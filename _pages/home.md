@@ -54,6 +54,20 @@ projects:
     tags: ["Android", "Android TV", "iOS coming soon"]
     url: /origami-planes/
     btn_label: "Discover the game"
+  - image_path: /assets/images/projects/sprint-turbo.png
+    alt: "Sprint Turbo app icon"
+    title: "Sprint Turbo"
+    excerpt: "Your best song kicks in by itself at the right point of the race: import the course GPX, pick the turbo point and the Spotify track, and run."
+    tags: ["Android", "Spotify"]
+    url: "https://play.google.com/store/apps/details?id=net.bonysoft.sprintturbo"
+    btn_label: "Get it on Google Play"
+  - image_path: /assets/images/projects/bonus-stage.png
+    alt: "Bonus Stage app icon: a pixel-art trophy"
+    title: "Bonus Stage"
+    excerpt: "An open source, unofficial companion app for RetroAchievements, with a retro look and optional CRT effects."
+    tags: ["Kotlin Multiplatform", "Android", "iOS"]
+    url: "https://github.com/danybony/bonus-stage"
+    btn_label: "View on GitHub"
 
 photography_eyebrow: "Photography"
 photography_title: "Through the lens"

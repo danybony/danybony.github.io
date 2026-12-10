@@ -84,7 +84,11 @@ layout: default
     <div class="project-grid">
       {% for p in page.projects %}
         <a class="card project" href="{% if p.url contains '://' %}{{ p.url }}{% else %}{{ p.url | relative_url }}{% endif %}">
-          <img class="project__icon" src="{{ p.image_path | relative_url }}" alt="{{ p.alt | escape }}" width="96" height="96" loading="lazy">
+          {% if p.image_path %}
+            <img class="project__icon" src="{{ p.image_path | relative_url }}" alt="{{ p.alt | escape }}" width="96" height="96" loading="lazy">
+          {% elsif p.icon %}
+            <span class="project__icon project__icon--glyph" aria-hidden="true"><i class="{{ p.icon }}"></i></span>
+          {% endif %}
           <div class="project__body">
             <h3>{{ p.title }}</h3>
             {% if p.excerpt %}<p>{{ p.excerpt }}</p>{% endif %}

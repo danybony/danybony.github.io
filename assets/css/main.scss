@@ -925,13 +925,14 @@ a.bento__item:hover {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(#{"min(100%, 460px)"}, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(#{"min(100%, 320px)"}, 1fr));
   gap: 20px;
 }
 
 .project {
   display: flex;
-  gap: 24px;
+  flex-direction: column;
+  gap: 20px;
   align-items: flex-start;
   padding: clamp(20px, 3vw, 28px);
   color: inherit;
@@ -963,9 +964,18 @@ a.bento__item:hover {
   transition: transform 0.3s var(--ease);
 }
 
+.project__icon--glyph {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+  color: var(--accent-contrast);
+  font-size: 2.4rem;
+}
+
 .project__body {
   display: flex;
   flex-direction: column;
+  flex: 1;
   min-width: 0;
 
   h3 {
@@ -979,6 +989,7 @@ a.bento__item:hover {
   }
 
   .bento__more {
+    margin-top: auto;
     padding-top: 16px;
   }
 }
@@ -1002,10 +1013,6 @@ a.bento__item:hover {
 }
 
 @media (max-width: 479px) {
-  .project {
-    flex-direction: column;
-  }
-
   .project__icon {
     width: 72px;
     height: 72px;
