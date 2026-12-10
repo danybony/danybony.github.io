@@ -74,6 +74,34 @@ layout: default
 </section>
 {% endif %}
 
+{% if page.projects %}
+<section class="section" id="projects">
+  <div class="container">
+    <header class="section__header">
+      <p class="eyebrow">{{ page.projects_eyebrow | default: 'Projects' }}</p>
+      <h2>{{ page.projects_title }}</h2>
+    </header>
+    <div class="project-grid">
+      {% for p in page.projects %}
+        <a class="card project" href="{% if p.url contains '://' %}{{ p.url }}{% else %}{{ p.url | relative_url }}{% endif %}">
+          <img class="project__icon" src="{{ p.image_path | relative_url }}" alt="{{ p.alt | escape }}" width="96" height="96" loading="lazy">
+          <div class="project__body">
+            <h3>{{ p.title }}</h3>
+            {% if p.excerpt %}<p>{{ p.excerpt }}</p>{% endif %}
+            {% if p.tags %}
+              <ul class="project__tags">
+                {% for tag in p.tags %}<li>{{ tag }}</li>{% endfor %}
+              </ul>
+            {% endif %}
+            <span class="bento__more">{{ p.btn_label | default: 'Learn more' }} <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 {% if page.photography %}
 <section class="section">
   <div class="container">

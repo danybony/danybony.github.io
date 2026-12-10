@@ -44,6 +44,17 @@ focus:
     url: "https://gdg.community.dev/gdg-milano/"
     btn_label: "GDG Milan"
 
+projects_eyebrow: "Projects"
+projects_title: "Things I've built"
+projects:
+  - image_path: /origami-planes/icon.png
+    alt: "Origami Planes app icon"
+    title: "Origami Planes"
+    excerpt: "Fold, throw and glide: a one-button paper plane game set in hand-cut paper landscapes."
+    tags: ["Android", "Android TV", "iOS coming soon"]
+    url: /origami-planes/
+    btn_label: "Discover the game"
+
 photography_eyebrow: "Photography"
 photography_title: "Through the lens"
 photography_intro: "From conference stages to products and aerial shots."
